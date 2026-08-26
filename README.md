@@ -27,7 +27,7 @@ The application can analyze:
 - Performance metrics
 - User-friendly Streamlit interface
 
-##nTechnologies Used
+## Technologies Used
 
 - Python
 - Streamlit
